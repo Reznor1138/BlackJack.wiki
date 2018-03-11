@@ -9,6 +9,7 @@ El juego de cartas del Black jack para un jugador contra la máquina. ¡100% jue
 
 Esta wiki consta de:
 
--Guía de instalación
--Requisitos del sistema
--Manual del usuario
+- Guía de instalación
+- Requisitos del sistema
+- Manual del usuario
+- También puede consultar el README.MD [aquí](https://github.com/Reznor1138/BlackJack/blob/master/README.md)
