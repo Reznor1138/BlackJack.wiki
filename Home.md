@@ -1,1 +1,14 @@
-Welcome to the BlackJack wiki!
+## Bienvenido a la wiki de BlackJack
+
+# El Casino de Ninjesus - BlackJack 
+El juego de cartas del Black jack para un jugador contra la máquina. ¡100% juego justo!
+<p align="center">
+ <img src="http://www.blackjack.org/wp-content/uploads/2017/11/ad-300-250.gif" alt="BlackJack"
+  width="600" height="300"/>
+</p>
+
+Esta wiki consta de:
+
+-Guía de instalación
+-Requisitos del sistema
+-Manual del usuario
